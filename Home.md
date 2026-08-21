@@ -13,14 +13,13 @@ represents a template that can easily be modified to test for almost any known h
 The software is released as perl source code, and is  
 <a href="https://opensource.org/">OSI Certified Open Source Software<img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Osi_standard_logo.png" alt="OSI Approved" width="60"></a>
 
-To download it, just [click here](ftp://ftp.ccb.jhu.edu/pub/software/brca_diagnostic.tar.gz).
+To download it, just run
 
-After downloading, uncompress the distribution file by typing:
 ```
-tar -xzf brca_diagnostic.tar.gz
+git clone https://github.com/salzberg-lab/BRCA-diagnostic.git
 ```
 
-A directory named 'brca_diagnostic/' will be created which contains the software, and other
+A directory named 'BRCA-diagnostic/' will be created which contains the software, and other
 supporting files. Please consult the README file in that directory for further information.
 
 ## Contact Information
