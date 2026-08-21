@@ -19,7 +19,7 @@ To download it, just run
 git clone https://github.com/salzberg-lab/BRCA-diagnostic.git
 ```
 
-A directory named 'BRCA-diagnostic/' will be created which contains the software, and other
+A directory named `BRCA-diagnostic/` will be created which contains the software, and other
 supporting files. Please consult the README file in that directory for further information.
 
 ## Contact Information
